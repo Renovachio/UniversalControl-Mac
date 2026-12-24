@@ -51,13 +51,18 @@ After that, the phone reconnects automatically. You don't need to pair again.
 - Lock, display sleep and sleep.
 - Log out, restart and shut down. These are off by default, turned on in the menu, and always ask for confirmation.
 
+**Screen and sound** (off until you turn on **Allow screen preview** and **Allow sound** in the menu)
+- See the Mac's screen, and click and drag directly on the picture.
+- Show a single open window, resized to fit the phone, then put back.
+- Hear the Mac's sound on your iPhone or iPad.
+
 ## Permissions
 
 | Permission | Why | If missing |
 |---|---|---|
 | Accessibility | Send pointer and keyboard events | The phone shows exactly what to enable |
 | Local Network | Be discoverable over Bonjour | Connect by IP address instead |
-| Screen & System Audio Recording | Only for the optional screen preview. Off by default | Other controls still work |
+| Screen & System Audio Recording | Only for the optional screen view and sound. Off by default | Other controls still work |
 | Automation ▸ loginwindow | Only for log out, restart and shut down. Off by default | Those commands report the missing permission |
 
 macOS never allows remote input on the lock screen, the login window or in password fields (Secure Input). The app tells you when that's why typing didn't work.
