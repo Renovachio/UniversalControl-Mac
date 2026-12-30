@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Universal Control Remote** (iPhone and iPad) and **Universal Remote for Mac**
+**Universal Remote** (iPhone and iPad) and **Universal Remote for Mac**
 
-Effective date: 11 December 2026
+Effective date: 30 December 2026
 
 ## Summary
 
@@ -10,7 +10,7 @@ These apps collect no personal data. Nothing you do in them is sent to us or to 
 
 ## What the apps do
 
-The iPhone/iPad app connects directly to your own Mac (or a supported TV) over your local network, and sends it pointer, keyboard and remote-control commands. The Mac app receives those commands and carries them out on your Mac.
+The iPhone/iPad app connects directly to your own Mac (or a supported TV) over your local network or your own Tailscale network, and sends it pointer, keyboard and remote-control commands. The Mac app receives those commands and carries them out on your Mac.
 
 ## Data we collect
 
@@ -18,8 +18,10 @@ None. The apps:
 
 - have no accounts and no sign-in
 - contain no analytics, advertising or tracking code
-- do not connect to any server operated by us or by others
+- do not connect to any server operated by us
 - do not store or log the text you type
+
+Tailscale, if you use it, is a separate service with its own privacy policy.
 
 ## Data stored on your devices
 
@@ -33,9 +35,9 @@ You can remove all of this by revoking devices in the Mac app or by deleting the
 
 ## Network and permissions
 
-- **Local Network** (iPhone, iPad and Mac): used only to find and connect to your own devices. All traffic stays on your local network and is end-to-end encrypted and mutually authenticated.
+- **Network** (iPhone, iPad and Mac): The apps connect to your own devices over your local network. If you use Tailscale on both devices, they can also connect through your own Tailscale network, and you can turn this off in either app. Traffic is end-to-end encrypted and mutually authenticated.
 - **Accessibility** (Mac): used only to move the pointer and type on your Mac when you send a command.
-- **Screen Recording** (Mac, optional and off by default): used only for the optional screen preview, sent only to your paired device.
+- **Screen Recording** (Mac, optional and off by default): used only for the optional screen view and sound, sent only to your paired device.
 
 ## Children
 
