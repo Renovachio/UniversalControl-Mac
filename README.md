@@ -1,6 +1,6 @@
 # Universal Remote for Mac
 
-A privacy-first menu-bar app that lets your iPhone or iPad control your Mac: trackpad, keyboard, media and presentation controls. It works on your local network only. There's no account and no cloud, and every session is paired with your approval and encrypted end to end.
+A privacy-first menu-bar app that lets your iPhone or iPad control your Mac: trackpad, keyboard, media and presentation controls. It works over your local network, or your own Tailscale network. There's no account and no cloud, and every session is paired with your approval and encrypted end to end.
 
 **[Download the latest release](https://github.com/Renovachio/UniversalControl-Mac/releases/latest)**
 
@@ -69,7 +69,7 @@ macOS never allows remote input on the lock screen, the login window or in passw
 
 ## Privacy and security
 
-- **Local only.** Traffic stays on your network: no servers, no accounts, no analytics.
+- **Your own network.** The apps connect to your own devices over your local network. If you use Tailscale on both devices, they can also connect through your own Tailscale network, and you can turn this off in either app. Traffic is end-to-end encrypted and mutually authenticated. There are no servers of ours, no accounts and no analytics.
 - **Approval-based pairing.** Each new device must be approved on the Mac after you compare a 6-digit code.
 - **Encrypted and authenticated.** Every session uses the Noise XX handshake with keys pinned per device. Device identities are stored in the Keychain.
 - **You stay in control.** You can revoke any paired device, or use **Disconnect All**, from the menu. If the connection drops, any held keys and buttons are released automatically.
